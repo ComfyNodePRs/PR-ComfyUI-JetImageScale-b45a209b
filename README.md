@@ -45,7 +45,7 @@ Clone this repository into your ComfyUI custom nodes folder:
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/your-username/ComfyUI-JetImageScale.git
+git clone https://github.com/JetterTW/ComfyUI-JetImageScale.git
 ```
 
 ---
@@ -95,5 +95,5 @@ git clone https://github.com/your-username/ComfyUI-JetImageScale.git
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/your-username/ComfyUI-JetImageScale.git
+git clone https://github.com/JetterTW/ComfyUI-JetImageScale.git
 ```
